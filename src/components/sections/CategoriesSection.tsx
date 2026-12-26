@@ -76,7 +76,7 @@ export const CategoriesSection: React.FC<CategoriesSectionProps> = ({
                   {category.description}
                 </p>
                 <div className="mt-5 pt-4 border-t border-[#E5E7EB] flex items-center gap-1.5 text-sm font-semibold text-[#0F513D]">
-                  <span>View Listings</span>
+                  <span>Enquire</span>
                   <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" />
                 </div>
               </div>
