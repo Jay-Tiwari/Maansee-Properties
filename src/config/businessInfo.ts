@@ -1,11 +1,7 @@
 /**
  * Single source of truth for MAANSEE PROPERTIES business details.
- *
- * CRITICAL: The physical visiting card lists "Shop No. 3" while the
- * storefront signage lists "Shop No. 2". Keep OFFICE_SHOP_NUMBER visibly
- * flagged until the owner confirms the exact unit number.
  */
-export const OFFICE_SHOP_NUMBER = 'Shop No. [2/3 — Pending Confirmation]';
+export const OFFICE_SHOP_NUMBER = 'Shop No. 2';
 
 export const BUSINESS_INFO = {
   name: 'MAANSEE PROPERTIES',
