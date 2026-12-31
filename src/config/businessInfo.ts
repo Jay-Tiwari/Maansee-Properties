@@ -21,9 +21,9 @@ export const BUSINESS_INFO = {
     'Gaurav Galaxy Phase 1, Opposite Ambar Plaza Party Hall, Near Vijay Park, Mira Road (East), Thane – 401107, Maharashtra.',
   fullAddress: `${OFFICE_SHOP_NUMBER}, Gaurav Galaxy Phase 1, Opposite Ambar Plaza Party Hall, Near Vijay Park, Mira Road (East), Thane – 401107, Maharashtra.`,
   shortLocation: 'Gaurav Galaxy Phase 1, Mira Road (East), Thane',
-  googleMapsUrl: 'https://maps.app.goo.gl/oC2C8Nmxzkektdc16',
+  googleMapsUrl: 'https://maps.app.goo.gl/QhuY7yHUdWg1qRGt6',
   mapEmbedSrc:
-    'https://maps.google.com/maps?q=19.2775406,72.8727786&t=&z=17&ie=UTF8&iwloc=&output=embed',
+    'https://maps.google.com/maps?q=19.2775072,72.8726597&t=&z=17&ie=UTF8&iwloc=&output=embed',
 } as const;
 
 export function buildWhatsAppUrl(customMessage?: string): string {
